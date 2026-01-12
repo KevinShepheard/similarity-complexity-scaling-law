@@ -1,0 +1,1 @@
+Earlier internal versions separated guardrail scans and compression metrics into standalone modules. For the public release, all logic required to reproduce published results is contained within one analysis scripts. No external or hidden preprocessing steps are required.
